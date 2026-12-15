@@ -1,11 +1,13 @@
-import scrollImage from './scrollImage';
+import Intro from './Components/Intro';
+import './App.css';
+import './Components/scrollImage.css';
 
-function App() {
+
+export default function App() {
   return (
-    <div className="App">
-      <img src={scrollImage} alt="Scroll" />
-    </div>
+    <>
+      <Intro />
+    </>
   );
 }
 
-export default App;
