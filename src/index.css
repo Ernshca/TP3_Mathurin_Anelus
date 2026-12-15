@@ -1,0 +1,4 @@
+/* Pour s'assurer qu'il n'y a pas de marges autour de l'image de fond. */
+body {
+  margin: 0;
+}
