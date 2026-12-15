@@ -9,6 +9,7 @@
     height: 800px;
 }
 
+/* Parchemin désigner comme un fond*/
 .ContainerParchemin {
     position: relative;
     height: 800px;
@@ -33,9 +34,12 @@
 
 /* Titre du premier tableau */
 .Texte1 {
-    scale: 200px;
-    font-style: oblique;
-    color: aliceblue;
+    
+    font-style: normal;
+    color: #ffe293;
+    text-shadow: 2px 2px 5px black;
+    
+    
 }
 
  /* Premier tableau */
@@ -44,10 +48,22 @@
   position: relative;
   height: auto;
   display: block ;
-  font-style: bold;
+
   
 }
 
+/* Sous texte - nom de l'artiste*/
 .info1 {
-    color: aliceblue;
+    color: #ffe293;
+    text-shadow: 2px 2px 5px black;
+    
 }
+
+/* Poème et analyse du tableau */
+.info2{
+      color: #fde8c8;
+    text-shadow: 5px 5px 2px black;
+    
+}
+
+/*Ajouter animation gsap de tourbillons en bas du poème qui tourne*/
