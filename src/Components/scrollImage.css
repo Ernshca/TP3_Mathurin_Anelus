@@ -1,1 +1,53 @@
 /* Partie réalisée par Kelly-Ann  */
+
+
+.ContainerImages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 800px;
+}
+
+.ContainerParchemin {
+    position: relative;
+    height: 800px;
+    width: 600px;
+
+    background-image: url("../assets/Parchemin.jpg");
+}
+
+ 
+/* Fond sur lequel se trouve le texte */
+.Parchemin {
+    position: absolute;
+    top: 0;
+    left: 0;
+  height: 800px;
+}
+
+.Parchemin img {
+    height: 100%;
+}
+
+
+/* Titre du premier tableau */
+.Texte1 {
+    scale: 200px;
+    font-style: oblique;
+    color: aliceblue;
+}
+
+ /* Premier tableau */
+.Tableau1{
+  max-width: 100%;
+  position: relative;
+  height: auto;
+  display: block ;
+  font-style: bold;
+  
+}
+
+.info1 {
+    color: aliceblue;
+}
