@@ -17,7 +17,7 @@ export default function ScrollImages() {
         gsap.from(info2.current, {
             opacity: 0,
             duration: 3,
-            delay: 3,
+            delay: 5,
         });
     }, [container]);
  
@@ -42,7 +42,8 @@ export default function ScrollImages() {
 
             {/* Nom de l'artiste */}
            <div className="info1">
-            <h2>Un tableau d'Arnold Böcklin</h2>
+            <h2>Un tableau d'Arnold Böcklin <br />
+            <br /><center>1872 - Huile sur toile</center> </h2>
            </div>
 
             {/* Poème qui analyse le tableau */}
@@ -56,10 +57,12 @@ export default function ScrollImages() {
              Ce n'est plus qu'à ce fil qu'il doit sa vivacité. <br />
              Sous l'archet du violon, son futur semble scellé. <br />
              Tandis que chaque note l'approche éternellement de Morphée .»
+             {/* Poème entièrement écrit de ma plume, pas d'IA :)*/}
              
           
             </h3>
            </div>
+          
 
 
           </div>
