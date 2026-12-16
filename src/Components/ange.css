@@ -1,0 +1,66 @@
+/* Partie réalisé par Kelly-Ann */
+
+
+.contenantTableau {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 800px;
+}
+
+/* L'image désigné comme fond */
+.contenantImage {
+       position: relative;
+    height: 100vh;
+    width: 100%;
+    height: 100dvh;
+    overflow: hidden;
+
+    background-image: url("../assets/L\'ange\ déchu.jpg");
+    background-position: center;
+    background-size: cover;
+    display: block;
+}
+
+
+
+/* Titre du tableau */
+.Titre {
+    position: relative;
+    bottom: 250px;
+    left: 5px;
+    font-style: normal;
+    color: #000000;
+    text-shadow: 2px 2px 5px black;
+    
+}
+/* Informations sur le tableau */
+.infoTableau1 {
+    position: relative;
+    bottom: 250px;
+    color: #050505;
+    text-shadow: 2px 2px 5px black;
+    
+}
+
+/* Poème qui analyse le tableau */
+.poeme {
+    color: #f7eac9;
+    text-shadow: 5px 5px 1.4px black;
+    border:6px solid #0f345c;
+    background-color: #071B33;
+}
+
+/* Intérieur du poème */
+.poemeContainer {
+    position: absolute;
+    right: 2rem;
+    bottom: 10rem;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    align-items: center;
+    padding: 0;
+    box-sizing: border-box;
+}

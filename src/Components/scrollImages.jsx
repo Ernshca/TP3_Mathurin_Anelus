@@ -40,7 +40,7 @@ export default function ScrollImages() {
             <h1>Autoportrait avec la mort jouant du violon</h1>
            </div>
 
-            {/* Nom de l'artiste */}
+            {/* Détails du tableau */}
            <div className="info1">
             <h2>Un tableau d'Arnold Böcklin <br />
             <br /><center>1872 - Huile sur toile</center> </h2>

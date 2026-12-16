@@ -23,15 +23,6 @@
     display: block;
 }
 
- 
-/* Fond sur lequel se trouve le texte */
-.Parchemin {
-    position: absolute;
-    top: 0;
-    left: 0;
-  height: 800px;
-}
-
 
 
 
@@ -49,7 +40,7 @@
 
 
 
-/* Sous texte - nom de l'artiste*/
+/* Sous texte - informations sur le tableau*/
 .info1 {
     position: relative;
     bottom: 250px;
@@ -66,7 +57,7 @@
     background-color: rgb(80, 0, 0);
     
 }
-
+/* Intérieur du poème */
 .poemeContainer {
     position: absolute;
     right: 2rem;
@@ -79,4 +70,3 @@
     box-sizing: border-box;
 }
 
-/*Ajouter animation gsap de tourbillons en bas du poème qui tourne*/
