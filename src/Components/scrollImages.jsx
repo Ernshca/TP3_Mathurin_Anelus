@@ -1,6 +1,6 @@
 /* Partie réalisée par Kelly-Ann  */
 
-// Importation du css et de l'animation de fondu
+// Importation du css et de l'animation de fondu (gsap)
 import { useRef } from 'react';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
@@ -11,7 +11,7 @@ import "./scrollImage.css";
 export default function ScrollImages() {  
     const container = useRef();
     const info2= useRef();
-    
+
     // Apparition en fondu du poème du tableau d'Arnold Böcklin 
     useGSAP(() => {
         gsap.from(info2.current, {
