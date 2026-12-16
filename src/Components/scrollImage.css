@@ -6,7 +6,7 @@
     justify-content: center;
     align-items: center;
 
-    height: 800px;
+    height: 50em;
 }
 
 /* Parchemin désigner comme un fond*/
@@ -29,11 +29,11 @@
 /* Titre du premier tableau */
 .Texte1 {
     position: relative;
-    bottom: 250px;
-    left: 20px;
+    bottom: 15.625em;
+    left: 1.25em;
     font-style: normal;
     color: #ffe293;
-    text-shadow: 2px 2px 5px black;
+    text-shadow: 0.125em 0.125em 0.3125em black;
     
     
 } 
@@ -43,7 +43,7 @@
 /* Sous texte - informations sur le tableau*/
 .info1 {
     position: relative;
-    bottom: 250px;
+    bottom: 15.625em;
     color: #ffe293;
     text-shadow: 2px 2px 5px black;
     
@@ -52,8 +52,8 @@
 /* Poème et analyse du tableau */
 .info2{
       color: #f7eac9;
-    text-shadow: 5px 5px 1.4px black;
-    border:6px solid #ffe293 ;
+    text-shadow: 0.3125em 0.3125em 0.0875em black;
+    border: 0.375em solid #ffe293 ;
     background-color: rgb(80, 0, 0);
     
 }
@@ -70,3 +70,10 @@
     box-sizing: border-box;
 }
 
+@media screen and (width <= 46.875em){
+
+.info2{
+
+    
+}
+}

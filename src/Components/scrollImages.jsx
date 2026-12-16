@@ -33,21 +33,21 @@ export default function ScrollImages() {
 
          
 
-           <div className="poemeContainer" >
+           <div className="poemeContainer"  >
 
             {/* Titre de la page */}
-            <div className="Texte1">
+            <div className="Texte1" tabIndex="0">
             <h1>Autoportrait avec la mort jouant du violon</h1>
            </div>
 
             {/* Détails du tableau */}
-           <div className="info1">
+           <div className="info1" tabIndex="0">
             <h2>Un tableau d'Arnold Böcklin <br />
             <br /><center>1872 - Huile sur toile</center> </h2>
            </div>
 
             {/* Poème qui analyse le tableau */}
-           <div className="info2" ref={info2}>
+           <div className="info2" ref={info2} tabIndex="0"> 
             <h3>«C'est plus qu'un homme qui écoute, 
              c'est un homme qui sait. <br />
              Chaque note joué le rapproche de sa fin. <br />
