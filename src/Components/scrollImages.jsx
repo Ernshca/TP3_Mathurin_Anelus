@@ -1,37 +1,69 @@
 /* Partie réalisée par Kelly-Ann  */
 
-// Importation du css
+// Importation du css et de l'animation de fondu
+import { useRef } from 'react';
+import gsap from 'gsap';
+import { useGSAP } from '@gsap/react';
+gsap.registerPlugin(useGSAP);
 import "./scrollImage.css";
 
-// Tableau de la mort qui joue du violon
-export default function ScrollImages() {
+// Tableau de la mort qui joue du violon et son parchemin
+export default function ScrollImages() {  
+    const container = useRef();
+    const info2= useRef();
+    
+    // Apparition en fondu du poème du tableau d'Arnold Böcklin 
+    useGSAP(() => {
+        gsap.from(info2.current, {
+            opacity: 0,
+            duration: 3,
+            delay: 3,
+        });
+    }, [container]);
+ 
+
+
   return (
     <>
-      <div className="ContainerImages">
-        <div className="Tableau1">
-          <img src="/src/assets/la mort jouant du violon.jpg" alt="Autoportrait avec la mort jouant du violon d'Arnold Böcklin" />
+      <div className="ContainerImages" ref={container}>
+        
 
-        </div>
+        <div className="ContainerParchemin" >
+          
 
-        <div className="ContainerParchemin">
-          <div className="Texte1">
+         
+
+           <div className="poemeContainer" >
+
+            {/* Titre de la page */}
+            <div className="Texte1">
             <h1>Autoportrait avec la mort jouant du violon</h1>
-          </div>
+           </div>
 
-          <div className="info1">
+            {/* Nom de l'artiste */}
+           <div className="info1">
             <h2>Un tableau d'Arnold Böcklin</h2>
-          </div>
-          <div className="info2">
-            <h3>"c'est plus qu'un homme qui <strong>écoute</strong>, 
-            c'est un homme qui sait.
-            "</h3>
-           
+           </div>
+
+            {/* Poème qui analyse le tableau */}
+           <div className="info2" ref={info2}>
+            <h3>«C'est plus qu'un homme qui écoute, 
+             c'est un homme qui sait. <br />
+             Chaque note joué le rapproche de sa fin. <br />
+             Il entend, dans la musique, un destin tout tracé,<br />
+             et voit mourir ses jours au creux des refrains. <br />
+             La mort joue sa mélodie, dans un silence glacé. <br />
+             Ce n'est plus qu'à ce fil qu'il doit sa vivacité. <br />
+             Sous l'archet du violon, son futur semble scellé. <br />
+             Tandis que chaque note l'approche éternellement de Morphée .»
+             
+          
+            </h3>
+           </div>
 
 
           </div>
-          {/* <div className="Parchemin">
-            <img src="/src/assets/Parchemin.jpg" alt="Fond de parchemin" />
-          </div> */}
+          
         </div>
       </div>
 
