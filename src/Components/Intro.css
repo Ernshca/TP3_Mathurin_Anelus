@@ -1,4 +1,4 @@
-/* Wrapper pour le fond de la page d'introduction. */
+/* Image de fond pour la page d'introduction. */
 .intro {
     position: relative;
     width: 100%;
@@ -21,7 +21,7 @@
     font-family: 'Fraunces', serif;
     font-style: italic;
     font-weight: 500;
-    font-size: 9vw;
+    font-size: 10.8rem;
     letter-spacing: -0.042em;
     color: transparent;
     -webkit-text-stroke: 1.5px #492C24;
@@ -95,21 +95,46 @@
     color: #412B1F;
     margin: 0.625rem 0 0.3125rem 0;
 }
-/* 
-Billet Laisser-Passer de véritum */
+
+/* Billet Laisser-Passer de véritum */
 .ticket {
   position: absolute;
-  left: 50%;
-  bottom: 6rem;
-  transform: translateX(-50%);
-
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: fit-content;
+  bottom: 11.25rem;
   display: flex;
-  align-items: stretch;
+  align-items: center;
+  gap: 0;
+
+  
+
 }
 
 .ticket img {
   display: block;
-  height: 10rem;
+  height: 15rem;
   width: auto;
 }
 
+.ticket__stub {
+  margin-left: -0.125rem; /* S'assurer qu'il n'y a pas de trou entre les deux parties du billet */
+}
+
+/* Texte qui indique à l'utilisateur de faire défiler vers le haut pour continuer */
+
+.scroll-text {
+  position: absolute;
+  top: 1.5rem;
+  right: 2rem;
+  text-align: right;
+  opacity: 0;
+  z-index: 10;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-size: 1.50rem;
+  color: #492C24;
+  pointer-events: none; /* Empêche le texte d'interférer avec les interactions de l'utilisateur */
+
+}
