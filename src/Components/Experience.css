@@ -18,3 +18,23 @@
 .experience .floor > * {
   height: 100dvh;
 }
+
+/* Pages de Kelly-Ann : titres toujours visibles, peu importe la hauteur de l'écran */
+.experience .poemeContainer,
+.experience .poemeContainer2 {
+  top: 2rem;     
+  bottom: 10rem;
+}
+
+.experience .Texte1,
+.experience .info1,
+.experience .Titre,
+.experience .infoTableau1 {
+  bottom: auto;
+}
+
+
+.experience .info1,
+.experience .infoTableau1 {
+  margin-bottom: auto;
+}
