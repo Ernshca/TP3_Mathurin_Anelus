@@ -6,7 +6,7 @@
     height: 100dvh;
     overflow: hidden;
 
-    background-image: url("src/assets/LaBoheme_Tableau_Fond.png");
+    background-image: url("../assets/LaBoheme_Tableau_Fond.png");
     background-position: center;
     background-size: cover;
 
