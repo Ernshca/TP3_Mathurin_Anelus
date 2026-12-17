@@ -1,0 +1,90 @@
+/* Partie réalisé par Kelly-Ann */
+
+
+.contenantTableau {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 50em;
+}
+
+/* L'image désigné comme fond */
+.contenantImage {
+       position: relative;
+    height: 100vh;
+    width: 100%;
+    height: 100dvh;
+    overflow: hidden;
+
+    background-image: url("../assets/L'ange déchu.jpg");
+    background-position: center;
+    background-size: cover;
+    display: block;
+}
+
+
+
+/* Titre du tableau */
+.Titre {
+    position: relative;
+    bottom: 15.625em;
+    left: 0.3125em;
+    font-style: normal;
+    color: #000000;
+    text-shadow: 0.125em 0.125em 0.3125em black;
+    
+}
+/* Informations sur le tableau */
+.infoTableau1 {
+    position: relative;
+    bottom: 15.625em;
+    color: #050505;
+    text-shadow: 0.125em 0.125em 0.3125em black;
+    
+}
+
+/* Poème qui analyse le tableau */
+.poeme {
+    color: #f7eac9;
+    text-shadow: 0.125em 0.125em 0.0875em black;
+    border:0.375em solid #0f345c;
+    background-color: #071B33;
+}
+
+/* Intérieur du poème */
+.poemeContainer2 {
+    position: absolute;
+    right: 2rem;
+    bottom: 10rem;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    align-items: center;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Couleur des ailes qui seront animées */
+.ailesAnimation {
+    color: rgb(0, 0, 0);
+    font-size: 0.5em;
+}
+
+
+/* Adaptation pour petits écrans */
+@media screen and (width <= 46.875em){
+
+.contenantParchemin{
+    height: 1.5vh;
+}
+
+.poemeContainer{
+    bottom:.6em
+}
+
+.ailesAnimation {
+    color: aliceblue;
+}
+
+}
