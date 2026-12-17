@@ -1,1 +1,72 @@
 /* Partie réalisée par Kelly-Ann  */
+
+
+.ContainerImages {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 50em;
+}
+
+/* Parchemin désigner comme un fond*/
+.ContainerParchemin {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    height: 100dvh;
+    overflow: hidden;
+
+    background-image: url("../assets/Parchemin.jpg");
+    background-position: center;
+    background-size: cover;
+    display: block;
+}
+
+
+
+
+/* Titre du premier tableau */
+.Texte1 {
+    position: relative;
+    bottom: 15.625em;
+    left: 1.25em;
+    font-style: normal;
+    color: #ffe293;
+    text-shadow: 0.125em 0.125em 0.3125em black;
+    
+    
+} 
+
+
+
+/* Sous texte - informations sur le tableau*/
+.info1 {
+    position: relative;
+    bottom: 15.625em;
+    color: #ffe293;
+    text-shadow: 2px 2px 5px black;
+    
+}
+
+/* Poème et analyse du tableau */
+.info2{
+      color: #f7eac9;
+    text-shadow: 0.3125em 0.3125em 0.0875em black;
+    border: 0.375em solid #ffe293 ;
+    background-color: rgb(80, 0, 0);
+    
+}
+/* Intérieur du poème */
+.poemeContainer {
+    position: absolute;
+    right: 2rem;
+    bottom: 10rem;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    align-items: center;
+    padding: 0;
+    box-sizing: border-box;
+}
+

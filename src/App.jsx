@@ -1,29 +1,5 @@
-// import Intro from './Components/Intro';
-import './App.css';
-import './Components/scrollImage.css';
-// import Intro from './Components/Intro';
-// import LaBoheme from './Components/LaBoheme';
-import LaBohemeTableau from './Components/LaBohemeTableau';
+import Experience from './Components/Experience';
 
 export default function App() {
-  return <LaBohemeTableau />;
+  return <Experience />;
 }
-
-// export default function App() {
-//   return (
-//     <>
-     
-//       <LaBoheme />
-//     </>
-//   );
-// }
-
-
-// export default function App() {
-//   return (
-//     <>
-//       <Intro />
-//     </>
-//   );
-// }
-

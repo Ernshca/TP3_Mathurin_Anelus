@@ -1,0 +1,20 @@
+/* Page principale : on défile vers le haut, l'intro est en bas */
+.experience {
+  display: flex;
+  flex-direction: column-reverse; 
+  height: 100dvh;
+  overflow-y: auto;
+}
+
+/* Chaque étage prend exactement un écran */
+.floor {
+  flex-shrink: 0;
+  height: 100dvh;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Force les parties de Kelly-Ann à remplir l'étage (elles ont height: 50em) */
+.experience .floor > * {
+  height: 100dvh;
+}
